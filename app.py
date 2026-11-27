@@ -5812,7 +5812,7 @@ Cordialmente,
             df_creditos, df_grafico_4 = gerar_tabela_gerencial(df, [4])
 
             if df_creditos.empty:
-                st.info("Nenhuma fatura aguardando emissão de NE para exibir.")
+                st.info("Nenhuma fatura auditada aguardando emissão de Nota de Empenho! 🫡🇧🇷🍾🥂🥂🥂")
             else:
                 st.dataframe(df_creditos.style.format("R$ {:,.2f}").set_table_styles([
                     {'selector': 'th', 'props': [('background-color', '#2e6b54'), ('color', 'white'), ('font-weight', 'bold')]}
