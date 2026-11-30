@@ -1016,7 +1016,7 @@ if not st.session_state.logged_in:
     # =========================================================================
     # 🎨 IMAGEM FIXA NO CANTO INFERIOR DIREITO (Mascote/Apresentação)
     # =========================================================================
-    caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao_novembro_azul.png")
+    caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao_natal.png")
     if os.path.exists(caminho_mascote):
         with open(caminho_mascote, "rb") as f:
             data_mascote = base64.b64encode(f.read()).decode()
