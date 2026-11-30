@@ -68,10 +68,12 @@ pasta_projeto = os.path.dirname(os.path.abspath(__file__))
 caminho_logo = os.path.join(pasta_projeto, "LOGO-SISAFA-NAVAL.png")
 caminho_logo = os.path.join(pasta_projeto, "LOGO-SISAFA-NAVAL_outubro_rosa.png")
 caminho_logo = os.path.join(pasta_projeto, "LOGO-SISAFA-NAVAL_novembro_azul.png")
+caminho_logo = os.path.join(pasta_projeto, "LOGO-SISAFA-NAVAL-NATAL.png")
 caminho_logo_relatorio = os.path.join(pasta_projeto, "SISAFA-NAVAL-relatorio.png")
 caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao.png")
 caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao_outubro_rosa.png")
 caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao_novembro_azul.png")
+caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao_natal.png")
 caminho_mapeamento = os.path.join(pasta_projeto, "mapeamento-de-processo.png")
 caminho_favicon = os.path.join(pasta_projeto, "Favicon-SISAFA-NAVAL.png")
 caminho_escudo_dsm = os.path.join(pasta_projeto, "Simbolo-DSM_SISAFA.png")
@@ -931,8 +933,8 @@ def obter_tabela_referencia_glosa():
 
 # --- CONFIGURAÇÕES DE IMAGEM SEGURAS ---
 pasta_projeto = os.path.dirname(os.path.abspath(__file__))
-caminho_logo = os.path.join(pasta_projeto, "LOGO-SISAFA-NAVAL_novembro_azul.png")
-caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao_novembro_azul.png")
+caminho_logo = os.path.join(pasta_projeto, "LOGO-SISAFA-NAVAL-NATAL.png")
+caminho_mascote = os.path.join(pasta_projeto, "canto_inferior_direito_da_tela_de_apresentacao_natal.png")
 
 # Função para carregar imagem sem quebrar o app
 def carregar_imagem(caminho):
